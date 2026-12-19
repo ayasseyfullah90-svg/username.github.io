@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d18">
+    <meta name="description" content="Türkçe dil desteği olan PS4 oyunlarını keşfedin; resmi mağaza ve güvenli kurulum bilgilerine ulaşın.">
+    <title>Super Store — PS4 için Türkçe oyunlar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#ana-sayfa" aria-label="Super Store ana sayfa">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>super<span class="brand-accent">store</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menüyü aç veya kapat</span>
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+        <a href="#oyunlar">Oyunlar</a>
+        <a href="#kurulum">Kurulum</a>
+        <a href="#guvenli-oyun">Güvenli oyun</a>
+        <a class="nav-cta" href="https://store.playstation.com/tr-tr/" target="_blank" rel="noreferrer">PlayStation Store <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="ana-sayfa">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> PS4 STORE · TÜRKÇE VE YASAL OYUNLAR</div>
+          <h1>Oyunun keyfi,<br><span>kendi dilinde.</span></h1>
+          <p>Türkçe dil seçenekli PS4 oyunlarını keşfet. Tek tıkla oyunun resmî PlayStation Store sayfasını aç; güvenle edinip konsoluna indir.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#oyunlar">Oyunları keşfet <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#kurulum">Kurulum rehberi <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="shield-icon" aria-hidden="true">✓</span> Yalnızca yasal oyunlar ve resmî kaynaklar</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="game-tile tile-back"><span>△</span><small>OYUN<br>ARŞİVİ</small></div>
+          <div class="game-tile tile-front"><span class="tile-symbol">◈</span><small>PS4<br>SEÇKİSİ</small><i>01 — 04</i></div>
+          <div class="floating-chip chip-one">TÜRKÇE SES</div>
+          <div class="floating-chip chip-two">RESMÎ MAĞAZA</div>
+          <div class="art-glow"></div>
+        </div>
+        <div class="hero-footer"><span>01 / REHBER</span><span>OYUNUNU KEŞFET <span aria-hidden="true">→</span></span></div>
+      </section>
+
+      <section class="catalog section-wrap" id="oyunlar">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> OYUN KATALOĞU</div>
+            <h2>Ne oynamak istersin?</h2>
+            <p>Türkçe dil seçenekli oyunları bul, detayları resmî mağazada doğrula.</p>
+          </div>
+          <a class="text-link desktop-link" href="https://store.playstation.com/tr-tr/" target="_blank" rel="noreferrer">Tüm oyunlara göz at <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="catalog-tools">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <span class="sr-only">Oyun ara</span>
+            <input id="game-search" type="search" placeholder="Oyun adı ara..." autocomplete="off">
+            <kbd>Ctrl / ⌘ K</kbd>
+          </label>
+          <div class="filter-list" role="group" aria-label="Oyun türüne göre filtrele">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tümü <span>04</span></button>
+            <button class="filter-button" type="button" data-filter="aksiyon" aria-pressed="false">Aksiyon</button>
+            <button class="filter-button" type="button" data-filter="macera" aria-pressed="false">Macera</button>
+            <button class="filter-button" type="button" data-filter="hikaye" aria-pressed="false">Hikâye</button>
+          </div>
+        </div>
+
+        <div class="game-grid" id="game-grid">
+          <article class="game-card" data-title="uncharted 4 bir hırsızın sonu" data-category="aksiyon macera" data-language="Türkçe dublaj">
+            <div class="game-art art-uncharted"><span class="art-index">01</span><span class="art-title">UNCHARTED<br><b>4</b></span><span class="art-caption">BİR HIRSIZIN SONU</span><span class="art-lines"></span></div>
+            <div class="game-info">
+              <div class="game-type">AKSİYON <span>·</span> MACERA</div>
+              <h3>Uncharted 4: Bir Hırsızın Sonu</h3>
+              <div class="game-meta"><span class="language-pill"><i></i> Türkçe dublaj</span><span>Tek oyunculu</span></div>
+              <a class="store-link" href="https://store.playstation.com/tr-tr/search/Uncharted%204" target="_blank" rel="noreferrer">Resmî mağazada aç <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="game-card" data-title="god of war" data-category="aksiyon macera" data-language="Türkçe dublaj">
+            <div class="game-art art-god"><span class="art-index">02</span><span class="art-title">GOD<br><b>OF WAR</b></span><span class="art-caption">YENİ BİR BAŞLANGIÇ</span><span class="art-lines"></span></div>
+            <div class="game-info">
+              <div class="game-type">AKSİYON <span>·</span> MACERA</div>
+              <h3>God of War</h3>
+              <div class="game-meta"><span class="language-pill"><i></i> Türkçe dublaj</span><span>Tek oyunculu</span></div>
+              <a class="store-link" href="https://store.playstation.com/tr-tr/search/God%20of%20War" target="_blank" rel="noreferrer">Resmî mağazada aç <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="game-card" data-title="the last of us part ii" data-category="aksiyon hikaye" data-language="Türkçe dublaj">
+            <div class="game-art art-lastofus"><span class="art-index">03</span><span class="art-title">THE LAST<br><b>OF US</b></span><span class="art-caption">PART II</span><span class="art-lines"></span></div>
+            <div class="game-info">
+              <div class="game-type">AKSİYON <span>·</span> HİKÂYE</div>
+              <h3>The Last of Us Part II</h3>
+              <div class="game-meta"><span class="language-pill"><i></i> Türkçe dublaj</span><span>Tek oyunculu</span></div>
+              <a class="store-link" href="https://store.playstation.com/tr-tr/search/The%20Last%20of%20Us%20Part%20II" target="_blank" rel="noreferrer">Resmî mağazada aç <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="game-card" data-title="marvel's spider-man örümcek adam" data-category="aksiyon macera" data-language="Türkçe altyazı">
+            <div class="game-art art-spider"><span class="art-index">04</span><span class="art-title">MARVEL'S<br><b>SPIDER-MAN</b></span><span class="art-caption">NEW YORK SENİ BEKLİYOR</span><span class="art-lines"></span></div>
+            <div class="game-info">
+              <div class="game-type">AKSİYON <span>·</span> MACERA</div>
+              <h3>Marvel's Spider-Man</h3>
+              <div class="game-meta"><span class="language-pill"><i></i> Türkçe altyazı*</span><span>Tek oyunculu</span></div>
+              <a class="store-link" href="https://store.playstation.com/tr-tr/search/Marvel's%20Spider-Man" target="_blank" rel="noreferrer">Resmî mağazada aç <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="catalog-footnote">* Dil seçenekleri oyunun sürümüne ve mağaza bölgesine göre değişebilir. Satın almadan önce PlayStation Store ürün sayfasındaki dil bilgilerini kontrol et.</p>
+        <p class="empty-state" id="empty-state" hidden>Aramana uygun oyun bulunamadı. Başka bir ad veya tür dene.</p>
+      </section>
+
+      <section class="install-section" id="kurulum">
+        <div class="section-wrap install-layout">
+          <div class="install-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> KOLAY VE GÜVENLİ</div>
+            <h2>Oyunun hazır.<br><span>Sıradaki adım, kurulum.</span></h2>
+            <p>PS4 oyunlarını hesabınla PlayStation Store’dan alıp doğrudan konsoluna indir. Oyun dosyalarını yalnızca resmî mağazadan edin.</p>
+            <a class="button button-primary" href="https://www.playstation.com/tr-tr/support/games/" target="_blank" rel="noreferrer">Resmî destek sayfası <span aria-hidden="true">↗</span></a>
+          </div>
+          <ol class="install-steps">
+            <li><span class="step-number">01</span><div><h3>İnternete bağlan</h3><p>PS4'ünü internete bağla ve PlayStation Network hesabında oturum aç.</p></div></li>
+            <li><span class="step-number">02</span><div><h3>Oyunu mağazadan edin</h3><p>PlayStation Store'da oyunun PS4 sürümünü ve dil seçeneklerini kontrol et.</p></div></li>
+            <li><span class="step-number">03</span><div><h3>İndir ve oyna</h3><p>Kütüphane → Satın Alınanlar bölümünden oyunu indir; konsol güncellemelerini resmî kaynaktan yap.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="safety-section section-wrap" id="guvenli-oyun">
+        <div class="safety-icon" aria-hidden="true">✓</div>
+        <div class="safety-copy">
+          <div class="eyebrow">GÜVENLİ OYUN, RAHAT OYUN</div>
+          <h2>Yasal içerik. Güvenilir kaynak.</h2>
+          <p>Super Store oyun dosyası (PKG) dağıtmaz ve tek tıkla konsola kurulum yapmaz; oyunlar PS4'te PlayStation hesabın üzerinden indirilir. Ücretli oyunları ücretsiz indirme, konsol güvenliğini aşma veya yetkisiz mod menüsü bağlantıları sunulmaz. Oyunlarını resmî mağazadan edin, oyun içi izinli ayarları ve erişilebilirlik seçeneklerini kullan.</p>
+        </div>
+        <a class="safety-link" href="https://www.playstation.com/tr-tr/support/" target="_blank" rel="noreferrer">PlayStation destek <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#ana-sayfa" aria-label="Super Store ana sayfa"><span class="brand-mark" aria-hidden="true">S</span><span>super<span class="brand-accent">store</span></span></a>
+      <p>Bağımsız bir oyun keşif mağazasıdır; PlayStation veya Sony Interactive Entertainment ile bağlantılı değildir.</p>
+      <span class="footer-copy">© 2026 SUPER STORE</span>
+    </footer>
+  </body>
+</html>
